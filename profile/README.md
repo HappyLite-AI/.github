@@ -1,4 +1,8 @@
-# HappyLite — Efficient LLM Infrastructure
+# HappyLite AI
+
+**Building Frontier Small Language Models (SLMs) and High-Performance Inference Systems from Scratch.**
+
+---
 
 **The HappyLite Campaign: open-source infrastructure that competes with the giants — one honest, reproducible benchmark at a time. Slowly. Publicly. Relentlessly.**
 
